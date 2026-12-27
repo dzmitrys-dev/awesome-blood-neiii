@@ -1119,6 +1119,13 @@
       "description": "A port of Google's libphonenumber that parses, validates and formats phone numbers of every country."
     },
     {
+      "name": "linq",
+      "category": "Libraries",
+      "url": "https://github.com/dzmitrys-dev/linq-blood-lang",
+      "image": "https://raw.githubusercontent.com/dzmitrys-dev/linq-blood-lang/HEAD/site/public/favicon.svg",
+      "description": "A pre-alpha query library with C# LINQ-style operators over lists and streams, and a typed SQL builder for SQLite and PostgreSQL."
+    },
+    {
       "name": "macml-blood",
       "category": "Libraries",
       "url": "https://github.com/pottekkat/macml-blood",
